@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#121212">
+  <meta name="description" content="Descarga AltCapture Beta para Windows x64. Grabación de partidas y repetición local.">
+  <title>AltCapture · Descarga para Windows x64</title>
+  <link rel="icon" href="hoja.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i="skip">Saltar al contenido</a>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="#main" aria-label="AltCapture">
+        <img src="hoja.png" width="36" height="36" alt=""><img src="altcapture.png" width="136" height="22" alt="AltCapture">
+      </a>
+      <nav aria-label="Navegación">
+        <a href="#descarga" data-i="download">Descarga</a>
+        <a href="#preguntas">FAQ</a>
+        <a href="#soporte" data-i="support">Soporte</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap hero" id="descarga" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="version"><span aria-hidden="true"></span> 0.6.1 Beta</p>
+        <h1 id="hero-title">AltCapture</h1>
+        <p class="lead" data-i="lead">Graba tus partidas y guarda repeticiones en tu PC. El instalador ya trae todo lo necesario para usarlo sin conexión.</p>
+        <a class="button primary" href="https://github.com/ItsDam0/AltCapture/releases/download/v0.6.1-beta/AltCapture-0.6.1-Beta-Setup.exe">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+          <span data-i="downloadWin">Descargar para Windows x64</span>
+        </a>
+        <p class="file-line"><span>Windows 10 / 11 x64</span><span aria-hidden="true">·</span><span data-i="size">Instalador .exe · 60 MB</span></p>
+        <a class="text-link" href="https://github.com/ItsDam0/AltCapture/releases/download/v0.6.1-beta/AltCapture-0.6.1-Beta-Instalador.zip" data-i="zip">Descargar alternativa ZIP</a>
+      </div>
+      <div class="poster" aria-label="Identidad de AltCapture">
+        <img class="leaf" src="hoja.png" width="256" height="256" alt="Hoja blanca de AltCapture">
+        <img class="wordmark" src="altcapture.png" width="240" height="38" alt="">
+      </div>
+    </section>
+
+    <section class="faq-section" id="preguntas">
+      <div class="wrap two-col">
+        <div><p class="eyebrow">FAQ</p><h2 data-i="faqTitle">Antes de grabar</h2></div>
+        <div class="questions">
+          <details open><summary data-i="q1">¿En qué equipos funciona?</summary><p data-i="a1">Está pensada para Windows 10 y 11 de 64 bits. El codificador automático prueba Intel Quick Sync, NVIDIA NVENC y AMD AMF. Con H.264 puede usar la CPU si el hardware no está disponible.</p></details>
+          <details><summary data-i="q2">¿Cómo grabo y guardo una repetición?</summary><p data-i="a2">Elige Grabación o Búfer y pulsa F9 para iniciar o detener. En modo Búfer, pulsa F10 para guardar la repetición mientras sigues jugando.</p></details>
+          <details><summary data-i="q3">¿Dónde quedan los videos?</summary><p data-i="a3">Por defecto, en Videos › AltCapture. Puedes cambiar la carpeta durante la instalación o en Ajustes. La app guarda los videos localmente.</p></details>
+          <details><summary data-i="q4">¿Qué hago si el instalador da error?</summary><p data-i="a4">Prueba el ZIP y extrae todos los archivos antes de abrir el instalador. Si el aviso vuelve a aparecer, copia el texto exacto y compártelo con tu reporte.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap support two-col" id="soporte">
+      <div><p class="eyebrow" data-i="support">Soporte</p><h2 data-i="service">Atención al cliente</h2></div>
+      <div>
+        <p class="support-copy" data-i="supportText">Si encuentras un error, prepara un reporte para compartir con AltF4 o con la comunidad Lost Souls. Incluye la versión, tu GPU y el mensaje de Windows.</p>
+        <button type="button" class="button secondary" id="copy-report" data-i="copy">Copiar formato de reporte</button>
+        <p class="feedback" id="copy-feedback" role="status"></p>
+        <pre id="report-template" tabindex="0" data-i="template">Versión: AltCapture 0.6.1 Beta
+Windows y GPU:
+Paso donde falló:
+Mensaje exacto:
+FPS guardados, si hay clip:</pre>
+      </div>
+    </section>
+
+    <section class="credits-section" id="proyecto">
+      <div class="wrap credits">
+        <div><img class="credit-logo" src="https://avatars.githubusercontent.com/u/187060835?v=4" alt="" width="72" height="72" loading="lazy"><p class="eyebrow" data-i="developer">Desarrollador</p><h3>AltF4</h3><p data-i="independent">Desarrollador único y mantenedor de AltCapture.</p></div>
+        <div id="comunidad"><img class="credit-logo" src="lost-souls.png" alt="" width="72" height="72" loading="lazy"><p class="eyebrow" data-i="community">Comunidad base</p><h3>Lost Souls</h3><p data-i="communityText">Comunidad del proyecto para pruebas e ideas.</p></div>
+        <div><p class="eyebrow" data-i="collaborators">Colaboradores</p><h3>Orozco</h3></div>
+      </div>
+    </section>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div><div class="brand foot-brand"><img src="hoja.png" width="34" height="34" alt=""><img src="altcapture.png" width="126" height="20" alt="AltCapture"></div><p>Windows x64 · 0.6.1 Beta</p></div>
+        <div>
+          <h2 data-i="project">Proyecto</h2>
+          <a href="#descarga" data-i="download">Descarga</a>
+          <a href="https://github.com/ItsDam0/AltCapture">GitHub</a>
+          <a href="https://github.com/ItsDam0/AltCapture/releases/tag/v0.6.1-beta" data-i="release">Publicación de la beta</a>
+        </div>
+        <div>
+          <h2 data-i="support">Soporte</h2>
+          <a href="#preguntas">FAQ</a><a href="https://github.com/ItsDam0/AltCapture/issues/new/choose" data-i="bugs">Reportar un problema</a><a href="#comunidad">Lost Souls</a>
+        </div>
+        <div id="privacidad">
+          <h2 data-i="privacy">Privacidad</h2>
+          <p data-i="privacyText">Tus grabaciones se guardan en tu PC. Compartir un clip o reporte es opcional.</p>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <p>AltCapture · AltF4</p>
+        <div class="languages" role="group" aria-label="Idiomas">
+          <button type="button" data-lang="es" aria-pressed="true">Español</button>
+          <button type="button" data-lang="en" aria-pressed="false">English</button>
+          <button type="button" data-lang="pt" aria-pressed="false">Português</button>
+          <button type="button" data-lang="fr" aria-pressed="false">Français</button>
+          <button type="button" data-lang="de" aria-pressed="false">Deutsch</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
