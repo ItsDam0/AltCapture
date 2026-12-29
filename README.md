@@ -10,7 +10,7 @@ Grabador de partidas y repeticiones para Windows x64. Desarrollado por AltF4.
 ## Cambios en la 0.7.0
 
 - Guarda el video si falla la salida de audio o queda poco espacio.
-- Integra el parche de FreeAI para limitar el relleno de audio al finalizar.
+- Limita el relleno de audio a la duración del video al guardar.
 - Incluye FPS, RAM y CPU en **Copiar reporte** después de guardar un clip.
 
 Para actualizar, abre **Ajustes → General → Buscar actualización**. Cierra AltCapture antes de abrir el instalador.
