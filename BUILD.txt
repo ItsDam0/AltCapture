@@ -1,0 +1,22 @@
+AltCapture 0.7.0 Beta | Fuentes
+
+stage/app contiene el cliente, el motor de grabación en Python y los recursos
+de marca. launcher compila el lanzador gráfico x64 mediante GCC, LLVM COFF y
+GNU ld. installer contiene el asistente NSIS y su script de construcción.
+Las pruebas smoke.py, update_smoke.py, capture_smoke.py y ui_smoke.py viven en test.
+
+Para reproducir el instalador, preparar stage/runtime con CPython 3.13.16
+embeddable x64, cargar Tcl/Tk y tkinter del MSI Tcl/Tk del instalador CPython
+de la misma versión (DLLs en runtime, Lib/tkinter en runtime/tkinter y los
+tres directorios tcl en runtime/tcl), y extraer allí la rueda de PyAudioWPatch
+0.2.12.9 cp313 win_amd64. Configurar python313._pth con python313.zip, . y
+../app. Poner FFmpeg 9.1 essentials x64 de Gyan.dev en stage/bin/ffmpeg.exe.
+Incluir en stage/licenses sus avisos, licencia y fuentes correspondientes.
+Los artefactos de proveedores se entregan en el instalador, no en este ZIP.
+
+En Linux x64: python3 launcher/build.py y python3 installer/build.py.
+Se requiere GCC, LLVM, binutils y NSIS 3.11 o posterior.
+
+Para que el buscador de actualizaciones reconozca una beta, publica una
+release con etiqueta vX.Y.Z-beta y adjunta AltCapture-X.Y.Z-Beta-Setup.exe.
+Para una versión estable, usa vX.Y.Z y AltCapture-X.Y.Z-Setup.exe.
