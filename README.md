@@ -19,3 +19,12 @@ Para actualizar, abre **Ajustes → General → Buscar actualización**. Cierra 
 
 - [Discord](https://discord.gg/FQMBavdmD)
 - [Grumble](https://chat.grumble.gg/invite/y4Whv5hQ)
+
+## Código y desarrollo
+
+El código de la aplicación está en [stage/app](stage/app/), el lanzador en [launcher](launcher/) y el instalador en [installer](installer/). Consulta [BUILD.txt](BUILD.txt) para preparar las dependencias de compilación.
+
+Las pruebas están en [test](test/). Para ejecutarlas con Python 3.13 y FFmpeg/FFprobe disponibles, configura `PYTHONPATH=stage/app` y ejecuta `python test/update_smoke.py`, `python test/smoke.py` y `python test/capture_smoke.py`. La prueba de interfaz `test/ui_smoke.py` requiere una sesión gráfica con Tkinter.
+
+[GitHub Actions](https://github.com/ItsDam0/AltCapture/actions/workflows/ci.yml) comprueba la compilación y las actualizaciones en Windows y Linux, y ejecuta las pruebas de grabación y recuperación en Linux.
+
