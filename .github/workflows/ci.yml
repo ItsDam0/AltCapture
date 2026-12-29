@@ -1,0 +1,38 @@
+name: AltCapture CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    env:
+      PYTHONPATH: stage/app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Compile Python sources
+        run: python -m compileall -q stage/app test launcher installer
+      - name: Check update and settings logic
+        run: python test/update_smoke.py
+      - name: Install FFmpeg on Linux
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Test recording and audio logic
+        if: runner.os == 'Linux'
+        run: python test/smoke.py
+      - name: Test MP4 recovery and timing
+        if: runner.os == 'Linux'
+        run: python test/capture_smoke.py
